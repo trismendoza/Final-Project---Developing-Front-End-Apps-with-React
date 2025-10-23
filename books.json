@@ -1,0 +1,111 @@
+[
+  {
+    "id": 1,
+    "title": "Onyx Storm (The Empyrean, #3)",
+    "author": "Rebecca Yarros",
+    "price": 1220,
+    "image": "images/book7.png",
+    "desc": "A thrilling new adult romantic fantasy that follows Violet as she embarks on a perilous journey to gather allies and confront challenges in a world dominated by dragon riders and military conflict.",
+    "category": "shop"
+},
+  {
+    "id": 2,
+    "title": "Sunrise on the Reaping (The Hunger Games, #0.5)",
+    "author": "Suzanne Collins",
+    "price": 1500,
+    "image": "images/book6.png",
+    "desc": "This is a prequel to The Hunger Games series that delves into the early days of Panem and the origins of the brutal Hunger Games.",
+    "category": "shop"
+  },
+  {
+    "id": 3,
+    "title": "Great Big Beautiful Life",
+    "author": "Emily Henry",
+    "price": 1000,
+    "image": "images/book8.png",
+    "desc": "Intertwines the lives of two journalists, Alice and Hayden, as they compete to write the biography of a reclusive heiress, revealing deep family secrets and the transformative power of love.",
+    "category": "shop"
+  },
+  {
+    "id": 4,
+    "title": "Some People Need Killing",
+    "author": "Patricia Evangelista",
+    "price": 450,
+    "image": "images/book9.png",
+    "desc": "A gripping exploration of morality and justice, delving into the complexities of violence and the human condition through a series of interconnected narratives.",
+    "category": "shop"
+  },
+  {
+    "id": 5,
+    "title": "Deep End",
+    "author": "Ali Hazelwood",
+    "price": 680,
+    "image": "images/book10.png",
+    "desc": "A romantic comedy that follows a competitive swimmer and a charming neuroscientist as they navigate their unexpected chemistry and personal challenges in the high-stakes world of academia and sports.",
+    "category": "shop"
+  },
+  {
+    "id": 6,
+    "title": "The Women",
+    "author": "Kristin Hannah",
+    "price": 860,
+    "image": "images/book11.png",
+    "desc": "A poignant tale of resilience and sisterhood, chronicling the lives of women in a small town as they confront personal struggles and societal challenges during a tumultuous era.",
+    "category": "shop"
+  },
+
+  {
+    "id": "book1",
+    "title": "Little Women",
+    "author": "Louisa May Alcott",
+    "description": "Follows the lives and struggles of the four March sisters as they navigate adolescence, family, and their aspirations during the Civil War era.",
+    "image": "./images/book1.png",
+    "category": "bestselling",
+    "details": "Generations of readers young and old, male and female, have fallen in love with the March sisters of Louisa May Alcott’s most popular and enduring novel, Little Women. Here are talented tomboy and author-to-be Jo, tragically frail Beth, beautiful Meg, and romantic, spoiled Amy, united in their devotion to each other and their struggles to survive in New England during the Civil War. It is no secret that Alcott based Little Women on her own early life. While her father, the freethinking reformer and abolitionist Bronson Alcott, hobnobbed with such eminent male authors as Emerson, Thoreau, and Hawthorne, Louisa supported herself and her sisters with 'woman’s work,' including sewing, doing laundry, and acting as a domestic servant. But she soon discovered she could make more money writing. Little Women brought her lasting fame and fortune, and far from being the 'girl’s book' her publisher requested, it explores such timeless themes as love and death, war and peace, the conflict between personal ambition and family responsibilities, and the clash of cultures between Europe and America."
+  },
+  {
+    "id": "book2",
+    "title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "description": "A romantic novel that explores the themes of love, class, and social expectations through the witty and spirited interactions between Elizabeth Bennet and Mr. Darcy.",
+    "image": "./images/book2.png",
+    "category": "bestselling",
+    "details": "Pride and Prejudice has charmed generations of readers for more than two centuries. Jane Austen's much-adapted novel is famed for its witty, spirited heroine, sensational romances, and deft remarks on the triumphs and pitfalls of social convention. Author Jane Austen (1775-1817) was an English novelist whose works of social realism achieved unprecedented critical and popular success, though Austen herself remained an anonymous writer throughout her life."
+  },
+  {
+    "id": "book3",
+    "title": "A Little Life",
+    "author": "Hanya Yanagihara",
+    "description": "Follows four friends in New York City, focusing on the traumatic past of one, Jude St. Francis, and its impact on their lives and relationships.",
+    "image": "./images/book3.png",
+    "category": "bestselling",
+    "details": "When four classmates from a small Massachusetts college move to New York to make their way, they're broke, adrift, and buoyed only by their friendship and ambition. There is kind, handsome Willem, an aspiring actor; JB, a quick-witted, sometimes cruel Brooklyn-born painter seeking entry to the art world; Malcolm, a frustrated architect at a prominent firm; and withdrawn, brilliant, enigmatic Jude, who serves as their center of gravity. Over the decades, their relationships deepen and darken, tinged by addiction, success, and pride. Yet their greatest challenge, each comes to realize, is Jude himself, by midlife a terrifyingly talented litigator yet an increasingly broken man, his mind and body scarred by an unspeakable childhood, and haunted by what he fears is a degree of trauma that he’ll not only be unable to overcome—but that will define his life forever."
+  },
+  {
+    "id": "book4",
+    "title": "Flipped",
+    "author": "Wendelin Van Draanen",
+    "description": "A coming-of-age story that explores the evolving relationship between two childhood neighbors, Juli and Bryce, as they navigate love, friendship, and self-discovery.",
+    "image": "./images/book4.png",
+    "category": "bestselling",
+    "details": "Flipped is a romance told in two voices. The first time Juli Baker saw Bryce Loski, she flipped. The first time Bryce saw Juli, he ran. That's pretty much the pattern for these two neighbors until the eighth grade, when, just as Juli is realizing Bryce isn't as wonderful as she thought, Bryce is starting to see that Juli is pretty amazing. How these two teens manage to see beyond the surface of things and come together makes for a comic and poignant romance."
+  },
+  {
+    "id": "book5",
+    "title": "The Summer I Turned Pretty",
+    "author": "Jenny Han",
+    "description": "Follows Belly Conklin as she navigates love and heartbreak during her summers spent at a beach house with her family and childhood friends.",
+    "image": "./images/book5.png",
+    "category": "bestselling",
+    "details": "Belly measures her life in summers. Everything good, everything magical happens between the months of June and August. Winters are simply a time to count the weeks until the next summer, a place away from the beach house, away from Susannah, and most importantly, away from Jeremiah and Conrad. They are the boys that Belly has known since her very first summer—they have been her brother figures, her crushes, and everything in between. But one summer, one terrible and wonderful summer, the more everything changes, the more it all ends up just the way it should have been all along."
+  },
+  {
+    "id": "book6",
+    "title": "Sunrise on the Reaping",
+    "author": "Suzanne Collins",
+    "description": "A prequel to The Hunger Games series that delves into the early days of Panem and the origins of the brutal Hunger Games.",
+    "image": "./images/book6.png",
+    "category": "bestselling",
+    "details": "When you’ve been set up to lose everything you love, what is there left to fight for? As the day dawns on the fiftieth annual Hunger Games, fear grips the districts of Panem. This year, in honor of the Quarter Quell, twice as many tributes will be taken from their homes. Back in District 12, Haymitch Abernathy is trying not to think too hard about his chances. All he cares about is making it through the day and being with the girl he loves. When Haymitch’s name is called, he can feel all his dreams break. He’s torn from his family and his love, shuttled to the Capitol with the three other District 12 tributes: a young friend who’s nearly a sister to him, a compulsive oddsmaker, and the most stuck-up girl in town. As the Games begin, Haymitch understands he’s been set up to fail. But there’s something in him that wants to fight . . . and have that fight reverberate far beyond the deadly arena."
+  }
+]
